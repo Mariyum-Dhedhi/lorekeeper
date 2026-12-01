@@ -39,7 +39,7 @@ jobs:
     env:
       DATABASE_URL: postgresql://lorekeeper:lorekeeper@127.0.0.1:5432/lorekeeper
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           persist-credentials: false
       - uses: astral-sh/setup-uv@v6
